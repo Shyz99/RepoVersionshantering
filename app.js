@@ -1,3 +1,4 @@
 const greeting = "Bonjour";
-const hej = "hej då";
 const DMC = "Devil May Cry";
+const hej="hej då"
+const lundi="dormir"
